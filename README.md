@@ -6,12 +6,6 @@ Scan my own public IP address to see which ports are visible from the internet a
 ## Tool
 Nmap, run through the Zenmap GUI with the Intense scan profile.
 
-## Command
-`nmap -T4 -A -v x.x.x.x`
-
-- `-T4`: faster timing template
-- `-A`: OS detection, version detection, script scanning and traceroute
-- `-v`: verbose output
 
 ## Scope
 I scanned only my own IP address, which has been redacted. The scan was run from home Wi-Fi.
