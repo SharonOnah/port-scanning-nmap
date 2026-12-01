@@ -10,7 +10,7 @@ Nmap, run through the Zenmap GUI with the Intense scan profile.
 ## Scope
 I scanned only my own IP address, which has been redacted. The scan was run from home Wi-Fi.
 
-![Nmap scan output](images/nmap-scan.png)
+![Nmap scan output](image/nmap-scan.png)
 
 ## Findings
 - The host was up, with 0.086s latency.
